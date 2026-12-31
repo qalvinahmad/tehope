@@ -15,6 +15,8 @@ A Flutter game for Android, iOS and the web.</p>
 
 > This is the public showcase for the project. The source code is in a private repository.
 
+**[Live demo](https://tehope.vercel.app)**
+
 ## About
 
 Tehope is a six-handed No-Limit Texas Hold'em game you play alone against five bots. It needs no account and no internet, and there are no ads. You pick a table, buy in with coins from your balance, and play hand after hand; what is left in front of you goes back to your balance when you leave. Your statistics build up as you play, so you can see how you play.
@@ -84,6 +86,18 @@ These were taken from the web build at phone size (390 × 844).
 - **Hand evaluator.** It finds the best five cards out of seven and compares hands, including kickers.
 - **Bots.** Each bot rates its hand: before the flop from its two cards, after the flop from its best made hand. It weighs that against the price of calling, with its own style and a bit of randomness, so bots don't always play the same hand the same way.
 - **Statistics.** A recorder watches every hand and counts the events behind each statistic, for example voluntarily putting chips in before the flop, raising before the flop, or reaching a showdown.
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
+## Source code
+
+The source code is kept in a **private repository**. It is available on request for hiring and
+client reviews.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
 
 ## Author
 
